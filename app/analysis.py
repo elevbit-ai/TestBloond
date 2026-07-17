@@ -1,5 +1,5 @@
 """
-Test Bloond — educational color-spectrum analysis (study / computer vision only).
+Test Blood — educational color-spectrum analysis (study / computer vision only).
 
 This module never diagnoses disease. It only measures image color metrics
 for academic demonstration of digital image processing.
@@ -16,14 +16,14 @@ from PIL import Image
 
 
 DISCLAIMER_PT = (
-    "AVISO EDUCACIONAL: O Test Bloond é um programa de ESTUDO de visão "
+    "AVISO EDUCACIONAL: O Test Blood é um programa de ESTUDO de visão "
     "computacional e análise cromática de imagens. NÃO é dispositivo médico, "
     "NÃO diagnostica HIV nem qualquer outra doença, e NÃO substitui exames "
     "laboratoriais nem orientação de profissionais de saúde."
 )
 
 DISCLAIMER_EN = (
-    "EDUCATIONAL NOTICE: Test Bloond is a STUDY tool for computer vision and "
+    "EDUCATIONAL NOTICE: Test Blood is a STUDY tool for computer vision and "
     "image color analysis. It is NOT a medical device, does NOT diagnose HIV "
     "or any disease, and does NOT replace laboratory tests or clinical care."
 )
@@ -242,7 +242,7 @@ def save_histogram_png(path: str | Path, out_png: str | Path) -> Path:
     for i, (c, lab) in enumerate(zip(colors, labels)):
         hist, bins = np.histogram(arr[:, :, i].ravel(), bins=64, range=(0, 256))
         ax.plot(bins[:-1], hist, color=c, label=lab, linewidth=1.6)
-    ax.set_title("Test Bloond — histograma RGB (estudo)")
+    ax.set_title("Test Blood — histograma RGB (estudo)")
     ax.set_xlabel("Intensidade (0–255)")
     ax.set_ylabel("Pixels")
     ax.legend()

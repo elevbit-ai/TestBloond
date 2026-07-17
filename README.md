@@ -1,4 +1,4 @@
-# Test Bloond
+# Test Blood
 
 **Software educacional de análise cromática de imagens (estudo de visão computacional)**  
 por **Joaquim Pedro de Morais Filho**
@@ -8,11 +8,11 @@ por **Joaquim Pedro de Morais Filho**
 | Website | [usacomment.com](https://usacomment.com) |
 | E-mail | zicutake@mail.ru |
 | Versão | 1.0.0 |
-| Local no PC | `C:\Users\franc\TestBloond` |
+| Local no PC | `C:\Users\franc\TestBlood` |
 
 ## Aviso importante
 
-> **Test Bloond NÃO é um dispositivo médico.**  
+> **Test Blood NÃO é um dispositivo médico.**  
 > Não diagnostica HIV nem qualquer outra doença.  
 > Não substitui exames laboratoriais nem profissionais de saúde.  
 > Os resultados descrevem apenas propriedades de **cor da imagem** para fins de **estudo**.
@@ -27,7 +27,7 @@ por **Joaquim Pedro de Morais Filho**
 ## Estrutura
 
 ```
-TestBloond/
+TestBlood/
 ├── app/                 # Aplicativo desktop (Python)
 │   ├── main.py
 │   ├── analysis.py
@@ -35,14 +35,14 @@ TestBloond/
 ├── website/             # Site local + tutorial HTML
 ├── docs/TUTORIAL.md
 ├── scripts/             # Build EXE e publicação GitHub
-├── dist/                # TestBloond.exe (após build)
+├── dist/                # TestBlood.exe (após build)
 └── requirements.txt
 ```
 
 ## Executar
 
 ```powershell
-cd C:\Users\franc\TestBloond
+cd C:\Users\franc\TestBlood
 python -m pip install -r requirements.txt
 python app\main.py
 ```
@@ -53,8 +53,8 @@ python app\main.py
 powershell -ExecutionPolicy Bypass -File scripts\build_exe.ps1
 ```
 
-Executável: `dist\TestBloond\TestBloond.exe`  
-Atalho: `dist\Abrir_TestBloond.bat` (e na Área de Trabalho: `TestBloond.bat`)
+Executável: `dist\TestBlood\TestBlood.exe`  
+Atalho: `dist\Abrir_TestBlood.bat` (e na Área de Trabalho: `TestBlood.bat`)
 
 ## Website
 

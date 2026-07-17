@@ -1,4 +1,4 @@
-# Tutorial — Test Bloond
+# Tutorial — Test Blood
 
 **Autor:** Joaquim Pedro de Morais Filho  
 **Website:** https://usacomment.com  
@@ -6,13 +6,13 @@
 
 ## Aviso
 
-O **Test Bloond** é um software de **estudo** (visão computacional / análise cromática de imagens).  
+O **Test Blood** é um software de **estudo** (visão computacional / análise cromática de imagens).  
 **Não é dispositivo médico.** Não diagnostica HIV nem qualquer doença.
 
 ## Instalação rápida
 
 ```powershell
-cd C:\Users\franc\TestBloond
+cd C:\Users\franc\TestBlood
 python -m pip install -r requirements.txt
 python app\main.py
 ```
@@ -23,8 +23,8 @@ python app\main.py
 powershell -ExecutionPolicy Bypass -File scripts\build_exe.ps1
 ```
 
-Saída: `dist\TestBloond\TestBloond.exe`  
-Atalhos: `dist\Abrir_TestBloond.bat` e Área de Trabalho `TestBloond.bat`
+Saída: `dist\TestBlood\TestBlood.exe`  
+Atalhos: `dist\Abrir_TestBlood.bat` e Área de Trabalho `TestBlood.bat`
 
 ## Website
 

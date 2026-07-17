@@ -1,10 +1,10 @@
-# Publish Test Bloond repository to GitHub
+# Publish Test Blood repository to GitHub
 $ErrorActionPreference = "Stop"
 $Root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 Set-Location $Root
 
-$RepoName = "TestBloond"
-$Description = "Test Bloond — educational color-spectrum image study software by Joaquim Pedro de Morais Filho"
+$RepoName = "TestBlood"
+$Description = "Test Blood — educational color-spectrum image study software by Joaquim Pedro de Morais Filho"
 
 if (-not (Test-Path ".git")) {
   git init
@@ -14,7 +14,7 @@ if (-not (Test-Path ".git")) {
 git add -A
 git status
 
-$msg = "Test Bloond v1.0.0 — estudo de analise cromatica por Joaquim Pedro de Morais Filho"
+$msg = "Test Blood v1.0.0 — estudo de analise cromatica por Joaquim Pedro de Morais Filho"
 $staged = git diff --cached --name-only
 if ($staged) {
   git commit -m $msg

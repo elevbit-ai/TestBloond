@@ -1,6 +1,6 @@
-# Disclaimer — Test Bloond
+# Disclaimer — Test Blood
 
-**Test Bloond** by Joaquim Pedro de Morais Filho is an **educational / study**
+**Test Blood** by Joaquim Pedro de Morais Filho is an **educational / study**
 computer-vision project for **image color spectrum analysis**.
 
 ## Not a medical device

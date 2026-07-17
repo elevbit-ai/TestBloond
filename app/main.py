@@ -1,5 +1,5 @@
 """
-Test Bloond — desktop study application
+Test Blood — desktop study application
 Author: Joaquim Pedro de Morais Filho
 Site: usacomment.com | Email: zicutake@mail.ru
 
@@ -27,7 +27,7 @@ if str(APP_DIR) not in sys.path:
 
 from analysis import DISCLAIMER_PT, analyze_image, save_histogram_png  # noqa: E402
 
-APP_NAME = "Test Bloond"
+APP_NAME = "Test Blood"
 AUTHOR = "Joaquim Pedro de Morais Filho"
 SITE = "https://usacomment.com"
 EMAIL = "zicutake@mail.ru"
@@ -43,7 +43,7 @@ def resource_path(*parts: str) -> Path:
     return base.joinpath(*parts)
 
 
-class TestBloondApp(ctk.CTk):
+class TestBloodApp(ctk.CTk):
     def __init__(self) -> None:
         super().__init__()
         ctk.set_appearance_mode("dark")
@@ -279,7 +279,7 @@ class TestBloondApp(ctk.CTk):
         path = filedialog.asksaveasfilename(
             defaultextension=".json",
             filetypes=[("JSON", "*.json")],
-            initialfile=f"test_bloond_report_{datetime.now():%Y%m%d_%H%M%S}.json",
+            initialfile=f"test_blood_report_{datetime.now():%Y%m%d_%H%M%S}.json",
         )
         if not path:
             return
@@ -298,7 +298,7 @@ class TestBloondApp(ctk.CTk):
 
 
 def main() -> None:
-    app = TestBloondApp()
+    app = TestBloodApp()
     app.mainloop()
 
 

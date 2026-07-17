@@ -1,1 +1,1 @@
-"""Test Bloond application package (educational)."""
+"""Test Blood application package (educational)."""
