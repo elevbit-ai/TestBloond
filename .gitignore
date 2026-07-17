@@ -13,6 +13,7 @@ exports/
 .idea/
 .vscode/
 .pytest_cache/
-# Large PyInstaller tree (EXE stays on PC; rebuild with scripts/build_exe.ps1)
+# PyInstaller output (rebuild with scripts/build_exe.ps1)
 dist/TestBlood/
-dist/TestBlood.exe
+dist/TestBloond/
+dist/*.exe
