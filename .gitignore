@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+*.spec
+.DS_Store
+Thumbs.db
+exports/
+*.log
+.idea/
+.vscode/
+.pytest_cache/
+# Large PyInstaller tree (EXE stays on PC; rebuild with scripts/build_exe.ps1)
+dist/TestBloond/
+dist/TestBloond.exe
